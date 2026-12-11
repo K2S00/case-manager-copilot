@@ -1,0 +1,15 @@
+name = "case-manager-copilot"
+main = "worker/index.ts"
+compatibility_date = "2025-01-15"
+
+[vars]
+ENABLE_PUBLIC_ACCOUNTS = "false"
+ENABLE_LIVE_WEATHER = "false"
+ENABLE_NPPES_LOOKUPS = "false"
+ENABLE_ZIP_LOOKUP = "false"
+ENABLE_WORKERS_AI = "false"
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"

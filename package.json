@@ -1,0 +1,32 @@
+{
+  "name": "case-manager-copilot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "worker:dev": "wrangler dev --config wrangler.toml",
+    "worker:dev:accounts": "wrangler dev --config wrangler.accounts.toml",
+    "deploy": "npm run build && wrangler deploy --config wrangler.toml",
+    "deploy:accounts": "npm run build && wrangler deploy --config wrangler.accounts.toml",
+    "db:migrate:local": "wrangler d1 migrations apply case-manager-copilot --local --config wrangler.accounts.toml",
+    "db:migrate:remote": "wrangler d1 migrations apply case-manager-copilot --remote --config wrangler.accounts.toml"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "vite": "^6.0.7"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8",
+    "wrangler": "^3.99.0"
+  }
+}
